@@ -1,3 +1,0 @@
-# Lokartha
-
-Lokartha je mdasdsaddasASDasdASDSaDASasdxycxcyxyvcxcxvxycvy

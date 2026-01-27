@@ -1,3 +1,3 @@
-Delthorit je jeden z nejvýce významných kontinentů Lokarthy. Je velmi rozmanitý najdete tu od ledových pustin až po pouště. Je nejobydlenější kontinentem lokarthy, kromě hor zde všude žijí humanoidi. Odtuď také pocházejí první lidé.![[Lokartha/Delthorith/Mapy/Politická mapa Delthorithu.png]]
+Delthorit je jeden z nejvýce významných kontinentů Lokarthy. Je velmi rozmanitý najdete tu od ledových pustin až po pouště. Je nejobydlenější kontinentem lokarthy, kromě hor zde všude žijí humanoidi. Odtuď také pocházejí první lidé.![[Lokartha/Mapy/Politická mapa Delthorithu.png]]
 ## Vláda
 V Delthorithu panuje 11 království mezi které je rozděleno území, sjednocené pod jedním císařem, každé království si vládne primárně samo avšak pokud je nějáký větší problém zasáhne císař. Například kdyby chtěl někdo napadnout a obsadit Delthorith císař svolá všechny krále a bude požadovat jejich vojska, pak všichni budou společně čelit nepřátelům.
